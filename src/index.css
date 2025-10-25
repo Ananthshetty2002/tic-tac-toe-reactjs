@@ -1,0 +1,60 @@
+.board-row {
+  
+    text-align: center;
+    size: 300px;
+ 
+   bottom: 2px solid black;
+    
+}.board-row:before {
+    
+     text-align: center;
+    size: 300px;
+
+    border: 2px solid black;
+}
+.board-row:after {
+ 
+     text-align: center;
+    size: 100px;
+  
+   border: 2px solid black;
+}
+.square {
+    width: 100px;
+    height: 100px;
+    background: #fff;
+    border: 1px solid #999;
+    font-size: 72px;
+    font-weight: bold;
+    
+    text-align: center;
+    cursor: pointer;
+    outline: none;
+}
+.square:focus {
+    background: #ddd;
+}
+.game {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    /* flex-direction: column; */
+}
+.game-info {
+    margin-left: 20px;
+    text-align: right;
+    font-weight: bold;
+}
+/* .game-info ol,
+.game-info ul {
+    padding-left: 30px;
+} */
+
+body {
+    font: 14px "Century Gothic", Futura, sans-serif;
+    margin: 20px;
+}
+
+/* ol, ul {
+    padding-left: 30px;
+} */
